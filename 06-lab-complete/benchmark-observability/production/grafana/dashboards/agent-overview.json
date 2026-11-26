@@ -771,7 +771,7 @@
       "type": "timeseries",
       "title": "Cost burn rate (USD/giờ)",
       "id": 15,
-      "description": "Tốc độ tiêu tiền ước tính. Alert khi > $2/giờ",
+      "description": "Tốc độ tiêu tiền ước tính. Alert khi > $10/giờ",
       "datasource": {
         "type": "prometheus",
         "uid": "prometheus"
@@ -822,7 +822,7 @@
               },
               {
                 "color": "red",
-                "value": 2
+                "value": 10
               }
             ]
           }

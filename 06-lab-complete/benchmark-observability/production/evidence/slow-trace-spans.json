@@ -1,0 +1,21 @@
+{
+  "trace_id": "fd0eb8fa84a1396b11dadd778f8e191c",
+  "spans": [
+    {
+      "name": "agent.retrieve_context",
+      "duration_ms": 20.3
+    },
+    {
+      "name": "chat mock-llm-small",
+      "duration_ms": 1646.5
+    },
+    {
+      "name": "agent.run",
+      "duration_ms": 1667.1
+    },
+    {
+      "name": "POST /ask",
+      "duration_ms": 1669.6
+    }
+  ]
+}

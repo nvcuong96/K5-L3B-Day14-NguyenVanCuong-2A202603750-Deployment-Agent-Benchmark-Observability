@@ -50,10 +50,10 @@ groups:
       # ── Cost ──────────────────────────────────────────────
       # Ước tính tốc độ "đốt tiền" theo giờ dựa trên 5 phút gần nhất
       - alert: LLMCostBurnRateHigh
-        expr: sum(rate(llm_cost_usd_total{job="agent"}[5m])) * 3600 > 2
+        expr: sum(rate(llm_cost_usd_total{job="agent"}[5m])) * 3600 > 10
         for: 2m
         labels:
           severity: warning
         annotations:
-          summary: "Chi phí LLM đang vượt $2/giờ"
+          summary: "Chi phí LLM đang vượt $10/giờ"
           description: "Tốc độ chi tiêu hiện tại: ${{ $value | printf \"%.2f\" }}/giờ"
